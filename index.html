@@ -1,78 +1,72 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-edition="ordinary">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f4f5f7">
-  <meta name="description" content="Andi Yang, an HKU AI and Data Science student and independent developer. Native Apple apps, web development, research, and curriculum vitae.">
-  <title>Andi Yang · Apps & Development</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23141620'/%3E%3Ctext x='4' y='23' fill='%23f4f5f7' font-family='Arial,sans-serif' font-weight='bold' font-size='18'%3EAY%3C/text%3E%3C/svg%3E">
-  <link rel="stylesheet" href="/style.css">
-  <script src="/script.js" defer></script>
+  <link rel="canonical" href="https://yangandi.com/">
+  <meta name="description" content="Andi Yang, independent Apple and web developer studying AI and Data Science at the University of Hong Kong. Jaunty, publications and résumé.">
+  <title>Andi Yang · Apps &amp; Development</title>
+  <link rel="icon" href="assets/ay.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=20261215">
+  <script src="calendar.js"></script>
+  <script>document.documentElement.dataset.edition=Calendar.edition(Calendar.today()).id;</script>
+  <script defer src="geometry.js"></script>
+  <script defer src="script.js?v=20261215"></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="header-inner wrap">
-      <a class="wordmark" href="#main" aria-label="Andi Yang, back to introduction">AY</a>
-      <nav aria-label="Main navigation">
-        <a href="#work" data-section="work"><span class="nav-number" aria-hidden="true">01</span>Work</a>
-        <a href="#resume" data-section="resume"><span class="nav-number" aria-hidden="true">02</span>Résumé</a>
-        <a href="#outside" data-section="outside"><span class="nav-number" aria-hidden="true">03</span>Personal</a>
-      </nav>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap header">
+  <a class="monogram" href="#main" aria-label="Andi Yang, back to introduction">AY<span class="note" aria-hidden="true"></span></a>
+  <nav aria-label="Main navigation" id="nav"><a href="#work">Work</a><a href="#research">Research</a><a href="#resume">Résumé</a><a href="#outside">Personal</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main id="main" tabindex="-1">
+  <section class="wrap hero" aria-labelledby="intro-title">
+    <div class="lead">
+      <div class="identity">
+
+      <h1 id="intro-title">Andi <span>Yang</span></h1></div>
+      <div class="summary-row"><div class="role"><span>Independent developer</span><span>Year 2 · HKU</span></div><div>
+      <p class="intro">I build native Apple apps and websites. I’m studying AI &amp; Data Science at the University of Hong Kong.</p>
+      <div class="actions"><a class="button" href="#work">View my work</a><a href="#resume">Read résumé</a></div>
     </div>
-  </header>
-  <main id="main" tabindex="-1">
-    <section class="hero wrap" aria-labelledby="intro-title">
-      <h1 id="intro-title">Andi <span>Yang</span></h1>
-      <div class="hero-bottom">
-        <div class="hero-summary"><h2>Apple apps &amp; <br>web development</h2><p>Hong Kong</p></div>
-        <div class="hero-description"><p>I build native Apple apps and websites. I’m a second-year AI &amp; Data Science student at the University of Hong Kong.</p><div class="actions"><a class="inline-link" href="#work">View work</a><a class="inline-link" href="#resume">Read résumé</a><a class="inline-link" href="#contact">Contact</a></div></div>
+      </div></div>
+    <div class="sculpture">
+      <canvas id="object" data-tone="hero" aria-hidden="true"></canvas>
+      <button id="wish" type="button" hidden>Blow out the candles</button>
+    </div>
+    <canvas id="celebration" aria-hidden="true"></canvas>
+  </section>
+  <section id="work" class="wrap chapter" aria-labelledby="work-title">
+    <div class="rule"><canvas class="divider" aria-hidden="true" data-tone="line"></canvas><h2 id="work-title">Selected work</h2></div>
+    <article class="project" aria-labelledby="jaunty-title">
+      <div class="project-text">
+        <h3 id="jaunty-title"><img src="assets/jaunty-icon.png" alt="" width="62" height="62">Jaunty</h3>
+        <p class="platforms">Independent developer · iOS &amp; watchOS</p>
+        <p class="summary">Turn a timetable screenshot into a weekly schedule on iPhone and Apple Watch.</p>
+        <p>I built Jaunty to keep track of my own classes. When friends started using it too, I decided to release it for other students.</p>
+        <div class="actions project-actions"><a class="button" href="https://jauntyhk.app/en/" target="_blank" rel="noopener">Visit Jaunty<span class="sr-only"> (opens in a new tab)</span></a><a class="inline-link" href="https://apps.apple.com/hk/app/jaunty-student-timetable/id6811979809" target="_blank" rel="noopener">App Store<span class="sr-only"> (opens in a new tab)</span></a></div>
+
+        <p class="small">Free, with no ads or Jaunty account.</p>
       </div>
-    </section>
-    <section class="work-section wrap" id="work" aria-labelledby="work-title">
-      <div class="section-heading"><span class="section-number" aria-hidden="true">01</span><h2 id="work-title">Work</h2></div>
-      <article class="project" aria-labelledby="jaunty-title">
-        <div class="project-copy">
-          <div><p class="eyebrow">iPhone &amp; Apple Watch</p><h3 id="jaunty-title">Jaunty</h3></div>
-          <p class="project-description">A student timetable app that turns screenshots into an editable schedule.</p>
-          <p class="project-intro">Built for students in Hong Kong, with class information available on iPhone and Apple Watch.</p>
-          <div class="actions project-actions"><a class="button" href="https://jauntyhk.app/en/" target="_blank" rel="noopener">Visit Jaunty<span class="sr-only"> (opens in a new tab)</span></a><a class="inline-link" href="https://apps.apple.com/hk/app/jaunty-student-timetable/id6811979809" target="_blank" rel="noopener">App Store<span class="sr-only"> (opens in a new tab)</span></a></div>
-          <dl class="project-facts"><div><dt>Role</dt><dd>Independent developer</dd></div><div><dt>Platforms</dt><dd>iOS &amp; watchOS</dd></div><div><dt>Approach</dt><dd>Free, with no ads or Jaunty account</dd></div></dl>
-        </div>
-        <div class="project-visual" id="jaunty-preview">
-          <div class="visual-caption"><span class="jaunty-mark"><img src="/assets/jaunty-icon.png" alt="Jaunty" width="1024" height="1024"></span><span>Explore the app</span></div>
-          <div class="preview-tabs" role="tablist" aria-label="Jaunty app previews" hidden>
-            <button id="tab-week" role="tab" type="button" aria-controls="view-week" aria-selected="true">Week</button>
-            <button id="tab-import" role="tab" type="button" aria-controls="view-import" aria-selected="false" tabindex="-1">Import</button>
-            <button id="tab-watch" role="tab" type="button" aria-controls="view-watch" aria-selected="false" tabindex="-1">Watch</button>
-          </div>
-          <div class="preview-panels">
-            <section class="preview-panel" id="view-week" aria-label="Week preview">
-              <div class="preview-copy"><h4>Week view</h4><p>See classes, times and rooms together, including waitlisted and dropped courses.</p><p class="preview-note">Fictional timetable. Real Jaunty screen.</p></div>
-              <div class="preview-media"><a class="screen-link iphone-device" data-interface data-screen-title="Jaunty · Week view" href="/assets/jaunty-en-week-dark.webp" target="_blank" rel="noopener" aria-label="Enlarge the Jaunty week view"><img src="/assets/jaunty-en-week-dark.webp" width="1206" height="2622" alt="Jaunty’s weekly timetable with colour-coded classes, rooms and course states." loading="lazy" decoding="async"></a><a class="visual-footnote" data-interface data-screen-title="Jaunty · Week view" data-screen-alt="Jaunty’s weekly timetable with colour-coded classes, rooms and course states." href="/assets/jaunty-en-week-dark.webp" target="_blank" rel="noopener">Enlarge screenshot<span class="sr-only"> (opens an image preview or a new tab)</span></a></div>
-            </section>
-            <section class="preview-panel" id="view-import" aria-label="Import preview">
-              <div class="preview-copy"><h4>Check before saving</h4><p>Import timetable screenshots, review the draft and correct course details before adding them to your week.</p><div class="source-example"><span>Example timetable</span><p><strong>ARTS1001</strong><br>Monday · 09:30–11:20 · ST-101</p></div><p class="preview-note">Shared review screen. This example uses Just Tell Me; screenshot import uses the same review controls.</p></div>
-              <div class="preview-media"><a class="screen-link iphone-device" data-interface data-screen-title="Jaunty · Course review" href="/assets/jaunty-en-import-dark.webp" target="_blank" rel="noopener" aria-label="Enlarge the Jaunty course review screen"><img src="/assets/jaunty-en-import-dark.webp" width="1206" height="2622" alt="Jaunty’s course review screen showing an example course and its class details." loading="eager" decoding="async"></a><a class="visual-footnote" data-interface data-screen-title="Jaunty · Course review" data-screen-alt="Jaunty’s course review screen showing an example course and its class details." href="/assets/jaunty-en-import-dark.webp" target="_blank" rel="noopener">Enlarge screenshot<span class="sr-only"> (opens an image preview or a new tab)</span></a></div>
-            </section>
-            <section class="preview-panel" id="view-watch" aria-label="Watch preview">
-              <div class="preview-copy"><h4>Next class on your wrist</h4><p>The Apple Watch companion shows the next class, its time and room. It keeps the last received timetable available offline.</p><p class="preview-note">Apple Watch companion. Fictional timetable.</p></div>
-              <div class="preview-media"><a class="screen-link watch-screen" data-interface data-screen-title="Jaunty · Apple Watch" href="/assets/jaunty-en-watch-dark.webp" target="_blank" rel="noopener" aria-label="Enlarge the Jaunty Apple Watch screen"><img src="/assets/jaunty-en-watch-dark.webp" width="416" height="496" alt="Jaunty on Apple Watch showing the next course, its time and room." loading="eager" decoding="async"></a><a class="visual-footnote" data-interface data-screen-title="Jaunty · Apple Watch" data-screen-alt="Jaunty on Apple Watch showing the next course, its time and room." href="/assets/jaunty-en-watch-dark.webp" target="_blank" rel="noopener">Enlarge screenshot<span class="sr-only"> (opens an image preview or a new tab)</span></a></div>
-            </section>
-          </div>
-        </div>
-        <div class="project-notes" id="jaunty-notes">
-          <div><h4>Building Jaunty</h4><p>I built Jaunty around the timetable I used as a student. Friends began using it too, which led me to continue developing the app as an independent developer.</p></div>
-          <div><h4>From screenshot to timetable</h4><p>On-device text recognition reads timetable screenshots. A review step gives users a chance to check and correct the draft before it becomes part of their schedule. Optional on-device AI can assist on supported devices. Timetable data stays on the device, with optional private iCloud sync.</p></div>
-          <p class="project-stack"><span>Built with</span> Swift · SwiftUI · SwiftData · CloudKit · Apple Vision · Foundation Models · WidgetKit · ActivityKit</p>
-        </div>
-      </article>
-    </section>
-    <section class="resume-section" id="resume" aria-labelledby="resume-title">
-      <div class="wrap">
-        <div class="section-heading"><span class="section-number" aria-hidden="true">02</span><h2 id="resume-title">Résumé</h2></div>
-        <div class="resume-content">
+      <figure id="jaunty-preview" class="devices"><canvas aria-hidden="true" class="fabric" data-tone="device"></canvas>
+        <a href="assets/jaunty-en-week-dark.webp" class="phone" id="view-week" aria-label="Open the full iPhone week view"><img width="1206" height="2622" alt="Jaunty showing weekday classes in a weekly calendar." src="assets/jaunty-en-week-dark.webp"></a>
+        <a href="assets/jaunty-en-watch-dark.webp" class="watch" id="view-watch" aria-label="Open the full Apple Watch view"><img width="416" height="496" src="assets/jaunty-en-watch-dark.webp" alt="Jaunty showing classes on Apple Watch."></a>
+        <figcaption>Jaunty on iPhone and Apple Watch · Sample timetable</figcaption>
+      </figure>
+    </article>
+    <div class="build" id="jaunty-notes"><h3>From screenshot<br> to timetable</h3><div><p>Apple Vision reads the screenshot on the device. Before saving, students can correct course codes, rooms and times. On supported devices, they can also use on-device AI to help with the import.</p><p>Schedules stay on the device unless the student enables private iCloud sync.</p><p class="stack">Swift · SwiftUI · SwiftData · CloudKit · Apple Vision · Foundation Models · WidgetKit · ActivityKit</p></div></div>
+  </section>
+  <section class="wrap chapter" id="research" aria-labelledby="research-title">
+    <div class="rule"><canvas class="divider" aria-hidden="true" data-tone="line"></canvas><h2 id="research-title">Research</h2></div>
+    <article class="entry publication"><p class="publication-meta">Published · 2026<span class="ref">DOI</span></p><div><h3><a href="https://doi.org/10.1016/j.tourman.2025.105273" target="_blank" rel="noopener">Communication modality, authenticity, and continuance usage intention of GenAI chatbots: A media richness theory perspective<span class="sr-only"> (opens DOI in a new tab)</span></a></h3><p class="detail">Yang, H., Song, H., Zhang, Y., Ma, E., &amp; <strong>Yang, A.</strong> (2026). <cite>Tourism Management, 112</cite>, Article 105273.</p></div></article>
+    <article class="entry publication"><p class="publication-meta">In press · 2026<span class="ref">Essex repository</span></p><div><h3><a href="https://repository.essex.ac.uk/44359/" target="_blank" rel="noopener">Mega-influencer, authenticity, influence, and visit intention: Moderators of influencer-destination collaboration and content benefit appeal<span class="sr-only"> (opens University of Essex repository in a new tab)</span></a></h3><p class="detail">Yang, H., Song, H., Xia, L., &amp; <strong>Yang, A.</strong> (2026). <cite>Journal of Travel &amp; Tourism Marketing</cite>. In press.</p></div></article>
+    <article class="entry publication"><p class="publication-meta">Published · 2024<span class="ref">DOI</span></p><div><h3><a href="https://doi.org/10.1080/19368623.2024.2308531" target="_blank" rel="noopener">Understanding the consequences of robotic interaction quality and outcome quality: A three-phased affordance theory-based approach<span class="sr-only"> (opens DOI in a new tab)</span></a></h3><p class="detail">Yang, H., Song, H., Xia, L., &amp; <strong>Yang, A.</strong> (2024). <cite>Journal of Hospitality Marketing &amp; Management, 33</cite>(6), 763–783.</p></div></article>
+  </section>
+  <section class="wrap chapter" id="resume" aria-labelledby="resume-title">
+    <div class="rule"><canvas class="divider" aria-hidden="true" data-tone="line"></canvas><h2 id="resume-title">Résumé</h2></div>
+    <div class="resume-content">
           <section class="resume-group" aria-labelledby="education-title">
             <h3 id="education-title">Education</h3>
             <div class="group-body">
@@ -88,14 +82,6 @@
               <article class="entry"><div class="entry-heading"><h4>Conference Presenter</h4><p class="date">2023</p></div><p class="entry-title">5th International Tourism and Retail Service Management Conference</p><p>Presented “Towards an Understanding of Customer Experiences with ChatGPT in Tourism” with Kelan Ye.</p></article>
             </div>
           </section>
-          <section class="resume-group" aria-labelledby="research-title">
-            <h3 id="research-title">Research</h3>
-            <div class="group-body">
-              <article class="entry publication"><p class="publication-meta">Published · 2026</p><h4><a href="https://doi.org/10.1016/j.tourman.2025.105273" target="_blank" rel="noopener">Communication modality, authenticity, and continuance usage intention of GenAI chatbots: A media richness theory perspective<span class="sr-only"> (opens DOI in a new tab)</span></a></h4><p class="detail">Yang, H., Song, H., Zhang, Y., Ma, E., &amp; Yang, A. (2026). <cite>Tourism Management, 112</cite>, Article 105273.</p></article>
-              <article class="entry publication"><p class="publication-meta">Published · 2024</p><h4><a href="https://doi.org/10.1080/19368623.2024.2308531" target="_blank" rel="noopener">Understanding the consequences of robotic interaction quality and outcome quality: A three-phased affordance theory-based approach<span class="sr-only"> (opens DOI in a new tab)</span></a></h4><p class="detail">Yang, H., Song, H., Xia, L., &amp; Yang, A. (2024). <cite>Journal of Hospitality Marketing &amp; Management, 33</cite>(6), 763–783.</p></article>
-              <article class="entry publication"><p class="publication-meta">In press · 2026</p><h4><a href="https://repository.essex.ac.uk/44359/" target="_blank" rel="noopener">Mega-influencer, authenticity, influence, and visit intention: Moderators of influencer-destination collaboration and content benefit appeal<span class="sr-only"> (opens University of Essex repository in a new tab)</span></a></h4><p class="detail">Yang, H., Song, H., Xia, L., &amp; Yang, A. (2026). <cite>Journal of Travel &amp; Tourism Marketing</cite>. In press.</p></article>
-            </div>
-          </section>
           <section class="resume-group" aria-labelledby="skills-title">
             <h3 id="skills-title">Technical skills</h3>
             <div class="skills-grid group-body">
@@ -105,11 +91,11 @@
               <div><h4>Tools &amp; practices</h4><p>Git, GitHub, Xcode, Docker, Linux, shell scripting, debugging, and technical documentation.</p></div>
               <section class="ai-development" aria-labelledby="ai-development-title">
                 <h4 id="ai-development-title">AI-assisted development</h4>
-                <p class="ai-intro">Use coding agents to explore repositories, plan changes, implement features, debug and refine interfaces. Supply project requirements and relevant context throughout the workflow.</p>
+                <p class="ai-intro">I give coding agents the relevant files and requirements, then use them to trace the code, plan changes and implement features.</p>
                 <div class="ai-details">
                   <div class="ai-capabilities" aria-label="Additional capabilities"><span>Context engineering</span><span>MCP integration</span></div>
-                  <div><h5>Agent configuration and orchestration</h5><p>Configure reusable skills, prompt templates, hooks and plugins. Delegate distinct tasks to specialised subagents and review their findings together.</p></div>
-                  <div><h5>Code review and verification</h5><p>Use Codex code review alongside personal review. Check changes against requirements, investigate test and regression feedback, and monitor token usage and cost.</p></div>
+                  <div><h5>Agent configuration and orchestration</h5><p>I configure reusable skills, prompt templates, hooks and plugins. I delegate distinct tasks to specialised subagents and review their findings together.</p></div>
+                  <div><h5>Code review and verification</h5><p>I review the diff myself alongside Codex code review, check it against the requirements and investigate test failures and regressions. I also track token usage and cost.</p></div>
                   <div class="ai-coding-tools"><h5>AI coding tools</h5><p>ChatGPT, OpenAI Codex, Claude Code, DeepSeek Harness, ZCode, Cursor, OpenCode, Pi and WorkBuddy.</p></div>
                 </div>
               </section>
@@ -120,27 +106,35 @@
             <div class="group-body"><p>Former Chairperson of Pui Kiu College’s Japanese Culture Club and Vice-Chairman of Multimedia Production (2023–24). Member of HKU’s Computer Science Association, Engineering Society, and Japanese Society.</p><p class="language-line"><span>Languages</span> Cantonese &amp; Mandarin (native), English (fluent; IELTS 8.0), and conversational Japanese.</p></div>
           </section>
         </div>
-      </div>
     </section>
-    <section class="outside-section wrap" id="outside" aria-labelledby="outside-title">
-      <div class="section-heading"><span class="section-number" aria-hidden="true">03</span><h2 id="outside-title">Personal</h2></div>
-      <div class="outside-copy"><p>Outside development and coursework, I enjoy photography, playing bass and listening to music.</p></div>
+
+    <section id="outside" class="wrap chapter" aria-labelledby="outside-title"><div class="rule"><canvas class="divider" aria-hidden="true" data-tone="line"></canvas><h2 id="outside-title">Personal</h2></div>
+    <div class="hobbies"><p>Outside of coding and coursework, I enjoy photography, playing bass and listening to music.</p>
+    <svg aria-hidden="true" viewBox="0 0 220 64" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2.5"><rect x="2" y="16" width="56" height="39" rx="5"/><path d="M14 16l5-8h19l5 8M7 23h8"/><circle cx="31" cy="35" r="13"/><circle cx="31" cy="35" r="8"/>
+      <g class="bass" transform="translate(94 44.5) rotate(-37)" stroke-linecap="round">
+        <path stroke-width="2.25" d="M9 -4C10 -9 18 -8 21 -12C23 -15 19 -16 15 -15C9 -14 6 -10 1 -12C-5 -15 -11 -16 -15 -10C-19 -4 -18 7 -13 12C-8 17 0 15 5 12C9 9 13 13 16 11C19 9 15 8 13 7Q10 6 10 4Z"/>
+        <path stroke-width="1.9" d="M8 -4L41 -3L44 -5L58 -5C64 -5 64 2 59 3L53 2Q49 1 45 3H41L8 4Z"/>
+        <path stroke-width="1.4" d="M41 -3V3M45 -5V-8M49.5 -5V-8M54 -5V-8M58.5 -5V-8"/>
+        <g stroke="none" fill="currentColor">
+          <ellipse cx="45" cy="-8.4" rx="1.65" ry="1.35"/><ellipse cx="49.5" cy="-8.4" rx="1.65" ry="1.35"/>
+          <ellipse cx="54" cy="-8.4" rx="1.65" ry="1.35"/><ellipse cx="58.5" cy="-8.4" rx="1.65" ry="1.35"/>
+          <circle cx="-5.8" cy="9.5" r="1.32"/><circle cx="-.7" cy="8.6" r="1.32"/>
+        </g>
+        <path stroke-width="2.3" d="M-11 -5.4V5.4M-4 -5.7V-.6M-.5 .6V5.7"/>
+        <path stroke-width=".69" d="M-11 -3.2L45 -2.1M-11 -1.05L49.5 -.7M-11 1.05L54 .7M-11 3.2L58.5 1.8"/>
+        <path stroke-width=".84" d="M13 -3.8V3.8M17 -3.7V3.7M22 -3.6V3.6M27.5 -3.4V3.4M34 -3.2V3.2"/>
+      </g>
+      <path d="M164 40V30A24 24 0 0 1 212 30V40"/><rect x="163" y="32" width="12" height="23" rx="5"/><rect x="201" y="32" width="12" height="23" rx="5"/></svg></div>
     </section>
-  </main>
-  <footer class="site-footer" id="contact">
-    <div class="wrap">
-      <div class="footer-main"><div><p class="eyebrow">Contact</p><a class="contact-link" href="mailto:yang.andi@connect.hku.hk">yang.andi@<wbr>connect.hku.hk</a>
-        <nav class="social-links" aria-label="Social profiles">
+</main>
+<footer id="contact"><canvas aria-hidden="true" class="fabric" data-tone="foot"></canvas><div class="wrap"><h2>Contact</h2>
+  <div class="address"><a href="mailto:yang.andi@connect.hku.hk">yang.andi@<wbr>connect.hku.hk</a><button id="copy" hidden>Copy email</button></div>
+  <nav class="social-links" aria-label="Social profiles">
           <a href="https://www.linkedin.com/in/andi-yang-91bb10379/"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.45 2H3.55C2.7 2 2 2.67 2 3.5v17c0 .83.7 1.5 1.55 1.5h16.9c.86 0 1.55-.67 1.55-1.5v-17c0-.83-.69-1.5-1.55-1.5ZM7.93 18.75H4.97V9.2h2.96v9.55ZM6.45 7.9a1.72 1.72 0 1 1 0-3.44 1.72 1.72 0 0 1 0 3.44Zm12.3 10.85h-2.96V14.1c0-1.11-.02-2.54-1.55-2.54-1.55 0-1.79 1.21-1.79 2.46v4.73H9.49V9.2h2.84v1.3h.04a3.11 3.11 0 0 1 2.8-1.54c3 0 3.58 1.98 3.58 4.56v5.23Z"/></svg><span>LinkedIn</span></a>
           <a href="https://x.com/andi__y"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.9 2H22l-6.78 7.75L23.2 22h-6.25l-4.9-6.4L6.45 22H3.32l7.25-8.29L2.9 2h6.4l4.43 5.86L18.9 2Zm-1.1 18h1.73L8.36 3.9H6.5L17.8 20Z"/></svg><span>X</span></a>
           <a href="https://github.com/yangandi114"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.54v-2.12c-3.09.67-3.74-1.31-3.74-1.31-.5-1.28-1.23-1.62-1.23-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15.99 1.7 2.6 1.21 3.23.93.1-.72.39-1.21.7-1.49-2.46-.28-5.05-1.23-5.05-5.49 0-1.21.43-2.2 1.14-2.98-.12-.28-.49-1.41.11-2.94 0 0 .93-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.12-1.43 3.05-1.14 3.05-1.14.6 1.53.23 2.66.11 2.94.71.78 1.14 1.77 1.14 2.98 0 4.27-2.6 5.2-5.07 5.48.4.35.75 1.02.75 2.06v3.09c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg><span>GitHub</span></a>
-        </nav></div></div>
-      <div class="footer-bottom"><a class="wordmark" href="#main" aria-label="Andi Yang, back to top">AY</a><p>Andi Yang · Hong Kong</p><a class="inline-link" href="#main">Back to top</a></div>
-    </div>
-  </footer>
-  <dialog id="interface-dialog" aria-labelledby="interface-title">
-    <div class="dialog-header"><h2 id="interface-title">Jaunty · Week view</h2><button id="close-interface" type="button">Close</button></div>
-    <div class="dialog-image"><img id="interface-image" src="/assets/jaunty-en-week-dark.webp" loading="lazy" alt="Jaunty’s weekly timetable with colour-coded classes, rooms and course states."></div>
-  </dialog>
+        </nav>
+  <div class="end"><a href="#main" class="monogram" aria-label="Back to introduction">AY<span class="note" aria-hidden="true"></span></a><span id="endnote">Andi Yang</span><a href="#main">Back to top</a></div></div></footer>
+<p class="sr-only" aria-live="polite" id="announce"></p>
 </body>
 </html>
